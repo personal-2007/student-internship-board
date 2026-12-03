@@ -2,6 +2,10 @@
 
 A responsive MERN-stack internship portal that helps students discover, explore, filter, and apply for internship opportunities across different technology domains.
 
+## Live Demo
+
+**Live Website:** https://agent-6b1185878e2717b5--student-internship-board.netlify.app/
+
 ## Project Overview
 
 EdVyro is designed to provide students with a simple platform to find internship opportunities based on their interests, skills, preferred work mode, and location.
@@ -204,12 +208,13 @@ Configure the production environment variables before deployment.
 
 ## Screenshots
 
-Add screenshots of the following application pages:
+### 1. Homepage
 
-1. Homepage <img width="1917" height="1193" alt="Screenshot 2026-12-03 204008" src="https://github.com/user-attachments/assets/013ff3a9-12dd-4ede-be27-f89b3929fc46" />
+<img width="1917" height="1193" alt="EdVyro Homepage" src="https://github.com/user-attachments/assets/013ff3a9-12dd-4ede-be27-f89b3929fc46" />
 
-2. Application Success Page <img width="1917" height="1198" alt="Screenshot 2026-12-03 204023" src="https://github.com/user-attachments/assets/988a15e6-ff57-43ed-96df-6690199d0239" />
+### 2. Application Page
 
+<img width="1917" height="1198" alt="EdVyro Application Page" src="https://github.com/user-attachments/assets/988a15e6-ff57-43ed-96df-6690199d0239" />
 
 ## Project Objective
 
@@ -223,4 +228,5 @@ EdVyro Student Internship Board demonstrates the development of a full-stack web
 
 **Project Name:** EdVyro – Student Internship Board  
 **Project Type:** Full Stack Web Development  
-**Technology:** MERN Stack
+**Technology:** MERN Stack  
+**Live Website:** https://agent-6b1185878e2717b5--student-internship-board.netlify.app/
