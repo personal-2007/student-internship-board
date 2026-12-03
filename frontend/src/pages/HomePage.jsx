@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import InternshipCard from "../components/InternshipCard";
 import ApplicationModal from "../components/ApplicationModal";
 import { fetchInternships } from "../services/api";
